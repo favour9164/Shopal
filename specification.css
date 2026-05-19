@@ -1,0 +1,555 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #D9D9D9;
+}
+.nav1{
+    display: flex;
+    gap: 85px;
+    margin-top: 30px;
+}
+.shopal , .Vector3{
+    display: flex;
+    gap: 10px;
+}
+.Vector4{
+    width: 594.9px;
+    height: 55px;
+    border-radius: 4.49px;
+    display: flex;
+    background-color:#FFFFFF;
+}
+input{
+    width: 539px;
+    height: 50px;
+    background-color:transparent;
+    border:none;
+    outline: none;
+}
+.Search{
+    padding: 20px;
+}
+.nav2{
+    display: flex;
+    gap: 520px;
+    padding: 30px 10px;
+    margin-top:30px;
+}
+.nav ul{
+    display: flex;
+}
+ul li{
+    list-style: none;
+    padding-left: 30px;
+}
+ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: medium;
+    font-weight: 200px;
+    font-style: normal;
+    font-family: sans-serif;
+}
+h2{
+    font-size: large;
+    font-weight:lighter;
+    font-family: sans-serif;
+}
+h1{
+    font-family: sans-serif;
+    font-size: xx-large;
+    font-weight: bold;
+    font-style: normal;
+}
+.Social{
+    display: flex;
+    justify-content: space-around;
+}
+.Social2 , .icon{
+    padding-right: 20px;
+}
+.allcostomer{
+    display: flex;
+    flex-direction: row;
+    background-color: #FFFFFF;
+    width: 1442px;
+    height: 218px;
+    top: 812px;
+    left: 34px;
+    padding: 30px 30px;
+    margin-left: 10px;
+    justify-content: space-around;
+}
+.womencom2{
+    width: 163px;
+    height: 161px;
+    border-radius: 16.3px;
+}
+.sapa{
+    width: 210px;
+    height: 133px;
+    top: 855px;
+    left: -301px;
+    padding-top: 20px;
+}
+.sapa2{
+    font-family: monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 21px;
+    line-height: 100%;
+    letter-spacing: -1%;
+    top: 20px;
+}
+.sapa1{
+    font-family: monospace;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: -1%;
+    color: #000000;
+}
+.Seller{
+    width: 336px;
+    height: 74px;
+    top: 884px;
+    left: 659px;
+    border-radius: 10px;
+    border: none;
+    margin:30px 30px;
+}
+.Seller:hover{
+    background-color: #1D2939;
+    color: #FFFFFF;
+}
+.avaliable{
+    display: flex;
+    gap: 100px;
+}
+ol li {
+    list-style: none;
+    font-family: monospace;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    cursor: pointer;
+    color:#EAECF0;
+    line-height:40px;
+}
+.veiw4{
+    font-family: monospace;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    color: #98A2B3;
+    margin-top: 50px;
+}
+footer{
+    background-color: #1D2939;
+    /* width: 1520px;
+    height: 352px; */
+    flex-wrap: nowrap;
+}
+.news{
+    width: 45px;
+    height: 25px;
+    border-radius: 14px;
+    color: #1D2939;
+    border: none;
+}
+.footer1{
+    /* width: 1522px;
+    height: 120px; */
+    gap: 64px;
+    padding-top: 48px;
+    padding-bottom: 48px;
+    background-color: #101828;
+    flex-wrap: wrap;
+}
+.cartcircle{
+    background-color: red;
+    width: 90%;
+    height: 50%;
+    border-radius: 50%;
+    display: flex;
+    position: relative;
+    top: -45px;
+    left: -5px;
+}
+.Social{
+    display: flex;
+    justify-content: space-around;
+    color: white;
+}
+.shopa {
+    display: flex;
+    color: #FFFFFF;
+    margin-top: 50px;
+}
+.Solutions{
+    display: flex;
+    gap: 10px;
+}
+.digital{
+    width: 320px;
+    height: 48px;
+    margin-top: 50px;
+    color: #EAECF0;
+    font-family: monospace;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+}
+.thumb{
+    width: 854px;
+    height: 463px;
+    margin: 30px 250px;
+    align-items: center;
+    justify-content: center;
+}
+.titlese{
+    font-family: monospace;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 21px;
+    line-height: 101%;
+    letter-spacing: -1%;
+    color: #0057FF;
+    margin-left: 30px;
+    margin-bottom: 10px;
+}
+.description{
+    width: 80%;
+    font-family: Montserrat;
+font-weight: 400;
+font-style: normal;
+font-size: 16px;
+line-height: 200%;
+letter-spacing: -1%;
+text-align: start;
+margin-left: 30px;
+}
+h1{
+    font-family: sans-serif;
+    font-size: xx-large;
+    font-weight: bold;
+    font-style: normal;
+}
+.Social{
+    display: flex;
+    justify-content: space-around;
+}
+.Social2 , .icon{
+    padding-right: 20px;
+}
+.reserved{
+    font-family:monospace;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    width: 920px;
+    height: 24px;
+    color: #98A2B3;
+}
+.loction4{
+    display: flex;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+.pic{
+    width: 20px;
+}
+.showdetail{
+    display: flex;
+    width: 1439px;
+    height: 740px;
+    opacity: 1;
+    background-color: #FFFFFF;
+    top: 176px;
+    left: 40px;
+    padding: 50px 50px;
+    margin: 10px 10px;
+}
+.titles{
+    font-family: monospace;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 32.66px;
+    line-height: 100%;
+    letter-spacing: -1%;
+}
+.band{
+    font-family:monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18.05px;
+    line-height: 100%;
+    letter-spacing: -1%;
+}
+.pricess{
+    font-family:monospace;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 43.84px;
+    line-height: 100%;
+    letter-spacing: -1%;
+    margin-bottom: 20px;
+}
+.saves{
+    border-bottom: 5px solid #d2c9c9;
+    border-top: 5px solid #cec6c6;
+    padding-top: 50px;
+    padding-bottom: 30px;
+}
+.itemtitle{
+    margin-bottom: 30px;
+}
+.shipping{
+    font-family: monospace;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 24.07px;
+    line-height: 100%;
+    letter-spacing: -1%;
+    margin-bottom: 10px;
+}
+.lagos{
+    font-family: monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 13.75px;
+    line-height: 100%;
+    letter-spacing: -1%;
+    margin-bottom: 10px;
+}
+.oyo{
+    font-family:monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 13.75px;
+    line-height: 100%;
+    letter-spacing: -1%;
+    color: #0038FE;
+}
+.cart{
+    width: 377.43px;
+    height: 64.36px;
+    opacity: 1;
+    border-radius: 8.6px;
+    border: none;
+    background-color: #D9D9D9;
+}
+.cart:hover{
+    background-color: #1D2939;
+    color: #FFFFFF;
+}
+.carts{
+    width: 377.43px;
+    height: 64.36px;
+    opacity: 1;
+    border-radius: 8.6px;
+    border: none;
+    background-color:#D9D9D9;
+}
+.carts:hover{
+    background-color: #1D2939;
+    color: #FFFFFF;
+}
+/* .cartcircle{
+    background-color: red;
+    width: 90%;
+    height: 50%;
+    border-radius: 50%;
+    display: flex;
+    position: relative;
+    top: -px;
+    left: -10px;
+} */
+.smallimage{
+    width: 100px;
+    height: 80px;
+    padding: 5px;
+}
+.smallimage:hover{
+    border: 5px solid black;
+}
+.star{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid black;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -20px;
+}
+.star img{
+    width: 45px;
+    height: 45px;
+    justify-content: center;
+}
+.buttonse{
+    margin-top: 90px;
+}
+.biggesstimage{
+    margin-top: 90px;
+    justify-content: space-between;
+    margin-right: 30px;
+}
+a , .home{
+    text-decoration: none;
+    color: black;
+    font-family:monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: -1%;
+}
+.homes{
+    font-family: monospace;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: -1%;
+    color:#000000;
+}
+.crossing{
+    margin-left: 30px;
+    margin-top: 20px;
+}
+.womencom{
+    display: flex;
+    gap: 30px;
+}
+.allcostomer{
+    display: flex;
+    flex-direction: row;
+    background-color: #FFFFFF;
+    width: 1442px;
+    height: 218px;
+    top: 812px;
+    left: 34px;
+    padding: 30px 30px;
+    margin-left: 10px;
+    justify-content: space-around;
+}
+.womencom2{
+    width: 163px;
+    height: 161px;
+    border-radius: 16.3px;
+}
+.descriptioncontainer{
+    background-color: #FFFFFF;
+    margin-top: 20px;
+    width: 1446px;
+    margin-left: 10px;
+}
+.game{
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 130%;
+    letter-spacing: -1%;
+    margin-left: 12px;
+}
+.productgood{
+    display: grid;
+    grid-template-columns: repeat(4 , 1fr);
+    margin-left:15px;
+    margin-top: 20px;
+}
+.goods{
+    width: 345px;
+    height: 400px;
+    border-radius: 15px;
+    background-color: #FFFFFF;
+}
+.thumg{
+    width: 345px;
+    height: 266px;
+    border-radius: 15px;
+}
+.titleser{
+    font-family: monospace;
+    font-weight: 400;
+    margin: 10px 10px;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: -1%;
+}
+.pricer{
+    font-family: monospace;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 38px;
+    margin: 10px 10px;
+    line-height: 100%;
+    letter-spacing: -1%;
+    color: #000000;
+}
+.ratingse{
+    margin: 10px;
+}
+.descriptimg{
+    width: 1428px;
+    height: 680px;
+}
+.titleses{
+    font-family:monospace;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: -1%;
+    color: #000000;
+    text-align: center;
+    padding: 20px 20px;
+}
+.shortaboutit{
+    font-family:monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: -1%;
+    text-align: center;
+    padding: 20px 20px;
+}
+.descriptimgs{
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: -1%;
+    margin-top:70px;
+    margin-left: 40px;
+}
+.descriptimgse{
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: -1%;
+    margin-top: 20px;
+    margin-left: 40px;
+    margin-bottom: 80px;
+}
+.active{
+   color:red;
+   font-size: medium;
+   font-weight: 800;
+}
+
+

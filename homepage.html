@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="home.css">
+    <title>Document</title>
+</head>
+<body>
+   <header>
+    <nav class="nav1"  id="navbar">
+        <div class="shopal">
+        <a href="homepage.html">
+            <img src="./image/shopal.png" alt=""/>
+        </a>
+            <div>
+                <h1>SHOPAL</h1>
+            </div>
+        </div>
+            <div>
+                <div class="Vector4">
+                    <img src="./image/Vector (3).png" class="Search" alt=""/>
+                    <div>
+                        <input type="text" id="seacrh" placeholder="Search for Products"/>
+                    </div>
+                </div>
+           </div>
+           <div class="Vector3">
+            <div>
+            <img src="./image/Vector (4).png" alt=""/>
+            </div>
+            <div>
+                <h2>Uyo</h2>
+            </div>
+           </div>
+           <div>
+            <div class="Vector3">
+                <img src="./image/Vector (5).png"  width="20px" alt=""/>
+                <div>
+                    <h2>Orders</h2>
+                </div>
+            </div>
+           </div>
+           <div class="cart56">
+            <a href="./place order.html">
+            <img src="./image/Vector (6).png" width="30px"  onclick="showpopup()" alt=""/>
+            </a>
+            <span class="cartcircle" id="countcounter" style="color: azure; align-items: center; justify-content: center;"></span>
+           </div>
+           <div  class="star">
+            <img src="./image/Ellipse 4.png" alt=""/>
+           </div>
+    </nav>
+
+    <nav  id="navbar">
+    <div class="nav2">
+        <div class="Vector3">
+        <div>
+           <img src="./image/Storefront.png" width="20px" alt=""/>
+        </div>
+           <div>
+            <h2>CATEGORIES</h2>
+           </div> 
+        </div>
+           <div class="nav">
+                <ul>
+                    <li>
+                        <a href="/">CLOTHINGS</a>
+                    </li>
+                    <li>
+                        <a href="/">SHOES</a>
+                    </li>
+                    <li>
+                        <a href="/">ELECTRONICS</a>
+                    </li>
+                    <li>
+                        <a href="/">GADGETS</a>
+                    </li>
+                    <li>
+                        <a href="/">JEWELRY</a>
+                    </li>
+                    <li>
+                        <a href="/">HEALTH & MEDICALS</a>
+                    </li>
+                </ul>
+           </div>
+        </div>
+    </nav>
+    <div id="popup" style="display:none; background-color:white; position: absolute; right:5%; margin-top: -120px; border: 2px solid black; width: 18%;">
+            <h1>cart</h1>
+            <div id="cartcontainer"></div>
+            <button>check out</button>
+        </div>
+   </header> 
+   <section>
+    <main class="main1">
+        <div>
+            <div>
+          <h1 class="new">NEW ARRIVAL</h1> 
+          </div>
+          <div class="lines">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+          </div> 
+        </div>
+    </main>
+
+    <main>
+        <div>
+            <img src="./image/Rectangle 16.png" class="Rectangle" alt=""/>
+        </div>
+    </main>
+
+    <main class="main2">
+        <div>
+        <div class="shopus">
+               <button class="hot">
+                <h3>HOT DEALS</h3>
+               </button> 
+            <div class="under">
+                <span>UNDER</span>
+            </div>
+            <div class="shoes4">
+                <h2 class="amount">₦55,000</h2>
+                <div>
+                    <img src="./image/shoes.png" class="size"  alt=""/>
+                </div>
+            </div>
+            <div>
+                <a href="/" class="a">
+                <span class="shop">SHOP NOW</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+        <div class="shopus2">
+            <div>
+               <button class="hot2">
+                <h3>HOT DEALS</h3>
+               </button> 
+            <div>
+                <span class="under">UNDER</span>
+            </div>
+            <div class="glass">
+                <h2 class="amount">₦15,100</h2>
+                <div>
+                    <img src="./image/glass.png" class="glas3" alt=""/>
+                </div>
+            </div>
+            <div>
+                <a href="/" class="a">
+                <span class="shop">SHOP NOW</span>
+                </a>
+            </div>
+            </div>
+        </div>
+
+        <div class="shopus5">
+            <div>
+               <button class="hot1">
+                <h3>HOT DEALS</h3>
+               </button> 
+            <div class="under">
+                <span>UNDER</span>
+            </div>
+            <div class="pexel">
+                <h2 class="amounts">₦45,500</h2>
+                <div> 
+                    <img src="/image/shadow.png" class="pexel1" alt="">
+                    <img src="./image/pexel.png" class="pexel2" alt="">
+                </div>
+            </div>
+            <div>
+                <a href="/" class="ac">
+                <span>SHOP NOW</span>
+                </a>
+            </div>
+        </div>
+    </div>
+    </main>
+
+    <main>
+        <div class="PRODUCT">
+            <div>
+                <h2 class="all2">ALL PRODUCT</h2>
+            </div>
+            <div class="sorted">
+            <div>
+                <select name="" id="">
+                    <option value="sorted by featured" selected disabled>sorted by featured</option>
+                    <option value="CLOTHINGS">CLOTHINGS</option>
+                    <option value="shoes">shoes</option>
+                    <option value="ELECTRONICS">ELECTRONICS</option>
+                    <option value="GADGETS">GADGETS</option>
+                    <option value="JEWELRY">JEWELRY</option>
+                    <option value="HEALTH & MEDICALS"></option>
+                </select>
+            </div>
+                <div class="Vector7">
+                <img src="./image/Vector (7).png" class="imgvector" alt=""/>
+            </div>
+        <div class="spacall">
+            <div class="space"></div>
+            <div class="spaces"></div>
+            <div class="space3"></div>
+            <div class="space2"></div>
+        </div>
+        </div>
+            </div>
+    </main>
+
+    <main>
+        <div id="products" class="product">
+        </div>
+    </main>
+
+    <main>
+        <div>
+            <div class="collection">
+                <div>
+                <img src="./image/collection.png" height="457px"  width="470px" alt="">
+                </div>
+                <div>
+                    <img src="./image/buy now.png" width="920px" alt="">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <main>
+         <main>
+        <div class="PRODUCT">
+            <div>
+                <h2 class="all2">SPECIAL SALES</h2>
+            </div>
+            <div class="sorted">
+            <div>
+                <select name="" id="">
+                    <option value="sorted by featured" selected disabled>sorted by featured</option>
+                    <option value="CLOTHINGS">CLOTHINGS</option>
+                    <option value="shoes">shoes</option>
+                    <option value="ELECTRONICS">ELECTRONICS</option>
+                    <option value="GADGETS">GADGETS</option>
+                    <option value="JEWELRY">JEWELRY</option>
+                    <option value="HEALTH & MEDICALS"></option>
+                </select>
+            </div>
+                <div class="Vector7">
+                <img src="./image/Vector (7).png" class="imgvector" alt="">
+            </div>
+        <div class="spacall">
+            <div class="space"></div>
+            <div class="spaces"></div>
+            <div class="space3"></div>
+            <div class="space2"></div>
+        </div>
+        </div>
+            </div>
+    <main>
+        <div id="productse" class="produce"></div>
+    </main>
+    <div class="STORES">
+        <h1>TOP STORES</h1>
+    </div>
+
+    <div class="company">
+        <div>
+            <img src="./image/nestle 1 (1).png" class="next3" alt="">
+        </div>
+        <div>
+            <img src="./image/slot 1.png" class="solt" alt="">
+        </div>
+        <div>
+         <img src="./image/arla 1.png" class="arla" alt="">   
+        </div>
+        <div>
+            <img src="./image/defacto.png" class="defacto" alt="">
+        </div>
+        <div>
+           <img src="./image/tecno.png" class="tecno" alt=""> 
+        </div>
+        <div>
+            <img src="./image/reliance.png" class="reliance" alt="">
+        </div>
+    </div>
+   </section>
+
+   <footer>
+    <main>
+        <div class="avaliable">
+            <div class="shopa">
+                <div>
+                <img src="./image/shopal.png" alt="">
+                </div>
+                <div>
+                  <h1>SHOPAL</h1>  
+                </div>
+            </div>
+
+            <div class="digital">
+                <p>
+                    Design amazing digital experiences that create more happy in the world.
+                </p>
+            </div>
+
+            <div>
+                <ol>
+                    <li class="veiw4">Product</li>
+                    <li>Overview</li>
+                    <li>Features</li>
+                    <div class="Solutions">
+                    <li>Solutions</li>
+                    <button class="news">New</button>
+                    </div>
+                    <li>Tutorials</li>
+                    <li>Pricing</li>
+                    <li>Releases</li>
+                </ol>
+            </div>
+    
+
+        <div>
+            <ol>
+                <li class="veiw4">Resources</li>
+                <li>Blog</li>
+                <li>Newsletter</li>
+                <li>Events</li>
+                <li>Help centre</li>
+                <li>Tutorials</li>
+                <li>Support</li>
+            </ol>
+        </div>
+
+        <div>
+            <ol>
+                <li class="veiw4">Social</li>
+                <li>Twitter</li>
+                <li>LinkedIn</li>
+                <li>Facebook</li>
+                <li>GitHub</li>
+                <li>AngelList</li>
+                <li>Dribbble</li>
+            </ol>
+        </div>
+
+        <div>
+        <ol>
+            <li class="veiw4">Legal</li>
+            <li>Terms</li>
+            <li>Privacy</li>
+            <li>Cookies</li>
+            <li>Licenses</li>
+            <li>Settings</li>
+            <li>Contact</li>
+        </ol>
+        </div>
+    </div>
+    </main>
+   </footer>
+   <footer class="footer1">
+    <div class="Social">
+        <div class="reserved">
+            <p>
+                &copy; 2077 shopal . All rights reserved.
+            </p>
+        </div>
+        <div class="Social2">
+           <img src="./image/Social icon.png" class="icon" alt="">
+           <img src="./image/Group (2).png" class="icon" alt="">
+           <img src="./image/Social icon (1).png" class="icon" alt="">
+           <img src="./image/Social icon (2).png" class="icon" alt="">
+           <img src="./image/Social icon (3).png" class="icon" alt="">
+           <img src="./image/Social icon (4).png" class="icon" alt="">
+        </div>
+    </div>   
+   </footer>
+   <script>
+        let searchproduct = [];
+        async function fecthproducts(){
+            try{
+                const response = await fetch("home.json")
+                const data = await response.json();
+                dataa = data;
+                searchproduct = data;
+                console.log(data)
+                displayproducts(data)
+                products()
+            }catch{
+                console.log(`catch error for me`)
+            } 
+        }
+        function displayproducts(data){
+            const sliceData = data.slice(0 , 18);
+            containerproduct.innerHTML="";
+            sliceData.map((item )=>{
+                let productcard = document.createElement("div")
+                productcard.classList.add("productcard")
+                productcard.innerHTML = `
+                <img src=${item.thumbnails} alt=${item.title}/>
+                <h3> ${item.title} </h3>
+                <h2> ${item.price} </h2>
+                <img src = ${item.rating}/>
+            `
+            containerproduct.appendChild(productcard)
+            productcard.addEventListener("click", () => showDetails(item))
+            productcard.addEventListener("click", () =>window.location.href=`home product detail.html?id=${item.id}`)
+            });
+        }
+
+        seacrh.addEventListener("input", (e) => {
+            let userSearch = e.target.value.toLowerCase().trim()
+            console.log(userSearch);
+            let filteredProduct = searchproduct.filter(product => product.title.toLowerCase().includes(userSearch))
+            displayProducts(filteredProduct)
+        });
+        function products(){
+            containerproducts.innerHTML=""
+            const sliceDatas = dataa.slice(18 , 30);
+            sliceDatas.map((item )=>{  
+                let productcards = document.createElement("div")
+                productcards.classList.add("productcards")
+                productcards.innerHTML = `
+                <img src=${item.thumbnails} alt=${item.title}/>
+                <h3> ${item.title} </h3>
+                <h2> ${item.price} </h2>
+                <img class = rating src = ${item.rating}/>
+            `
+            containerproducts.appendChild(productcards)
+            productcards.addEventListener("click", () => showDetails(item))
+            });
+        }
+
+        fecthproducts()
+
+
+
+
+        // function addtocart(id , titles , price){
+        //     let item = cart .find(pro => pro.id === id)
+        //     if(item){
+        //         item.qty++;
+        //     }else{
+        //         cart.push({id , titles , price , qty:1})
+        //     }
+        //     displaycart()
+        //     savetolocalstorge()
+        // }
+    </script>
+    <script src="cart.js"></script>
+    <script src="home.js"></script>
+</body>
+</html>
